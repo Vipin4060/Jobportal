@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+   body {
+  overflow-y: scroll;
+  overflow-x: hidden;
+
+}
+
+
+*{
+  margin: 0;
+  padding: 0;
+  
+}
